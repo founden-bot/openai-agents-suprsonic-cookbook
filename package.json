@@ -1,0 +1,13 @@
+{
+  "name": "openai-agents-suprsonic-cookbook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "node typescript/smoke.mjs"
+  },
+  "dependencies": {
+    "openai": "^4.95.0",
+    "suprsonic": "^0.3.4"
+  }
+}
